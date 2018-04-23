@@ -2,11 +2,14 @@
 
 ## Vad har jag gjort idag?
 
-* Påbörjat med skisserna över sidan och griddsystemet. Har börjat lite hemma och testat olika designer.
+* Valde tema för sidan, blev samma som gränssnittsdesign.
+* Brainstormade olika idéer och valde vilka jag ska ha med. 
+* Påbörjat med skisserna över sidan och griddsystemet. 
+* Har börjat lite hemma och testat olika designer.
 
 # Vad har du lärt dig/vad var svårt?
 
-* Hann inte klart så ska komplettera hemma. 
+* Hann inte klart så ska komplettera hemma eller under gränssnittlektionen.
 * Hittade en design på en toggle menu men lyckades inte få animeringarna att fungera.
 
 ## Vad ska jag göra nästa gång?
