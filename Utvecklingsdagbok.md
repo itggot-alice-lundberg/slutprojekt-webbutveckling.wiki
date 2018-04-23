@@ -7,7 +7,7 @@
 * Påbörjat med skisserna över sidan och griddsystemet. 
 * Har börjat lite hemma och testat olika designer.
 
-# Vad har du lärt dig/vad var svårt?
+## Vad har du lärt dig/vad var svårt?
 
 * Hann inte klart så ska komplettera hemma eller under gränssnittlektionen.
 * Hittade en design på en toggle menu men lyckades inte få animeringarna att fungera.
