@@ -16,6 +16,7 @@ Mobil och desktopskisserna uppvisar större layoutskillnader (t.ex olika grid- o
 *Submitknapp med animering
 *Sökruta som dyker upp när man klickar på förstoringsglaset
 *Jordgloben snurrar när man klickar.
+*Eventuellt ett kommentarsfält?
 
 4. Bildbehandling
 *Bakgrund (desktop)
