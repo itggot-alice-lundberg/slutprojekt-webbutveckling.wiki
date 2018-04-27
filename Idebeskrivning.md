@@ -1,7 +1,7 @@
 # 1. Idebeskrivning
 Det är en nyhetssida för spel.
 
-Startsida, huvudsidan, nyhetsflöde och nyhetsbrev.
+Huvudsidan, nyhetsflöde och nyhetsbrev.
 
 2. Skisser
 Följande krävs:
@@ -12,12 +12,13 @@ Skisserna visar gridsystem (och eventuella "komponenter" som finns inne i gridsy
 Skisser visar både mobil- och desktoputseende för åtminstone en av sidtyperna.
 Mobil och desktopskisserna uppvisar större layoutskillnader (t.ex olika grid- och navigationssystem)
 3. Domskript
-Följande krävs:
-
-En beskrivning av hur man kommer använda domskript på sidan.
-Ett "lite mer avancerat" domskript innebär t.ex en toggle-funktion, och att man i övergångarna använder CSS-transitions.
+*Star Wars toggle menu
+*Submitknapp med animering
+*Sökruta som dyker upp när man klickar på förstoringsglaset
+*Jordgloben snurrar när man klickar.
 
 4. Bildbehandling
-Följande krävs:
-
-En beskrivning av hur man på sidan kommer redigera fotografiska bilder för att uppnå önskad betygsnivå.
+*Bakgrund (desktop)
+*Slideshow med tre olika bilder
+*Popular/New med inkluderande bilder
+Flesta bilder kommer innehålla lagermaskar, effekter osv osv.
