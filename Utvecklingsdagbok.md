@@ -1,3 +1,19 @@
+# 2018-05-04
+
+## Vad har jag gjort idag?
+* Fick togglemenyn att fungera.
+* Skapat ett css sprite till mina ikoner.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Fick menyn att fungera.
+* Fick improvisera och lyckades få innehållet att döljas innan man klickar på menyn.. 
+* Skapa en css sprite.
+
+## Vad ska jag göra nästa gång?
+
+* Skapa en slideshow, lägga till innehållet i min main och footer på första sidan.
+
 # 2018-04-27
 
 ## Vad har jag gjort idag?
