@@ -1,3 +1,31 @@
+# 2018-05-18
+
+## Vad har jag gjort idag?
+* Gjort 3 av mina 4 bilder i photshop
+
+## Vad har du lärt dig/vad var svårt?
+
+* Blivit bättre på photoshop och olika tools.
+
+## Vad ska jag göra nästa gång?
+
+* Lägga in bilderna och innehållet i mina 3 sidor i "body" delen.
+
+# 2018-05-17
+
+## Vad har jag gjort idag?
+* Ändrat koden för mitt gridsystem till ett som jag tycker fungerar bättre.
+* Lagt till i mitt spritesheet och fått in innehållet i min nav.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Hur man använder spritesheet.
+* Lärt mig ett nytt sätt för att skriva koden till gridsystemet.
+
+## Vad ska jag göra nästa gång?
+
+* Skapa mina bilder i photoshop.
+
 # 2018-05-04
 
 ## Vad har jag gjort idag?
