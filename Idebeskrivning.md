@@ -11,13 +11,4 @@ Jag tänker använda mig av 2 olika domskript. Första är på huvudsidan i navi
 *2 bilder till min extra sida som jag inte kommer redigera i photoshop.
 
 2. Skisser
-Finns i misc mappen
-
-Följande krävs:
-
-Skisser för samtliga sidtyper
-De olika sidtyperna uppvisar olika layouter.
-Skisserna visar gridsystem (och eventuella "komponenter" som finns inne i gridsystemet (exempelvis en header som täcker flera columns, men i sig består av en logo och en menyknapp)).
-Skisser visar både mobil- och desktoputseende för åtminstone en av sidtyperna.
-Mobil och desktopskisserna uppvisar större layoutskillnader (t.ex olika grid- och navigationssystem)
-
+*Finns i misc mappen
