@@ -1,3 +1,31 @@
+
+# 2018-05-24
+
+## Vad har jag gjort idag?
+
+* Anpassat mina sidor till mobilform och tagit fram delar av innehållet till min sista sida.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Några av mina grids fungerar lite halvt, har behövt använda margin en del för att det ska hamna så som jag vill. 
+
+## Vad ska jag göra nästa gång?
+
+* Göra den sista sidan och anpassa till mobilform.
+
+# 2018-05-24
+
+## Vad har jag gjort idag?
+* Gjort klart photoshop och lagt in innehållet i två av mina sidor.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Sista delen i min main (anthem + text) kunde jag inte positionera som resten. Har testat ett annat gridsystem som jag tycker är enklare men eftersom det är nytt har jag fortfarande lite svårt för det. Men löste genom att använda position absolute. 
+
+## Vad ska jag göra nästa gång?
+
+* Anpassa sidorna till mobilform.
+
 # 2018-05-18
 
 ## Vad har jag gjort idag?
